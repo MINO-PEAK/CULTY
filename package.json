@@ -1,0 +1,30 @@
+{
+  "name": "cultivation-peak",
+  "version": "1.0.0",
+  "description": "ZERO WORLD ENGINE - Cultivation RPG AI Bot for Discord",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "cultivation",
+    "rpg",
+    "ai",
+    "gemini"
+  ],
+  "author": "MINO-PEAK",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "@google/generative-ai": "^0.3.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
